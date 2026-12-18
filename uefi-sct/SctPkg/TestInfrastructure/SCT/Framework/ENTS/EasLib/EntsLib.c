@@ -99,7 +99,6 @@ EFI_GUID                        gtEfiUnknownDeviceGuid = UNKNOWN_DEVICE_GUID;
 //
 // Configuration Table GUIDs
 //
-EFI_GUID                        gtEfiMpsTableGuid       = EFI_MPS_TABLE_GUID;
 EFI_GUID                        gtEfiAcpiTableGuid      = EFI_ACPI_TABLE_GUID;
 EFI_GUID                        gtEfiAcpi20TableGuid    = EFI_ACPI_20_TABLE_GUID;
 EFI_GUID                        gtEfiSMBIOSTableGuid    = EFI_SMBIOS_TABLE_GUID;

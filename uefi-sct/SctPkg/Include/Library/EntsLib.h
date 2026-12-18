@@ -66,7 +66,6 @@ Abstract:
 #include EFI_PROTOCOL_DEFINITION (ComponentName)
 #include EFI_GUID_DEFINITION (GlobalVariable)
 #include EFI_GUID_DEFINITION (Gpt)
-#include EFI_GUID_DEFINITION (Mps)
 #include EFI_GUID_DEFINITION (Acpi)
 #include EFI_GUID_DEFINITION (SmBios)
 
@@ -102,7 +101,6 @@ extern EFI_GUID             gtEfiUnknownDeviceGuid;
 extern EFI_GUID             gtEfiPartTypeSystemPartitionGuid;
 extern EFI_GUID             gtEfiPartTypeLegacyMbrGuid;
 
-extern EFI_GUID             gtEfiMpsTableGuid;
 extern EFI_GUID             gtEfiAcpiTableGuid;
 extern EFI_GUID             gtEfiAcpi20TableGuid;
 extern EFI_GUID             gtEfiSMBIOSTableGuid;
